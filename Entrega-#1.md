@@ -6,7 +6,7 @@
 
 ### Página Inicial con Lista (Heroku)
 
-https://proyecto-agiles-grupo-no3.herokuapp.com/list/
+https://proyecto-agiles-grupo-no3.herokuapp.com
 
 ### Módulo de Administración de Django
 
